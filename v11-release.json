@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-website-dog-gallery-6a6fc8376c18/main.dart.js",
-  "appMainSha256": "6a6fc8376c18bfc884c90c94fc586907047e13e38412287da9c72841d94f0120",
+  "appMainPath": "/app/bundles/v11-website-litter-preview-4449dfa88eaa/main.dart.js",
+  "appMainSha256": "4449dfa88eaa9bbcd5e063cebb53b52d8afe47cd2137311841a20ab0d9baa5be",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "website-dog-gallery",
+  "publication": "website-litter-preview",
   "registrationEnabled": false,
-  "release": "v11-website-dog-gallery-6a6fc8376c18",
+  "release": "v11-website-litter-preview-4449dfa88eaa",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
