@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-litter-create-cover-f128f7eb4776/main.dart.js",
-  "appMainSha256": "f128f7eb47764dc995c84d259e71d9bddc16d85978b82909b72b3ea9b4f17f4c",
+  "appMainPath": "/app/bundles/v11-website-studio-navigation-fc95f277144c/main.dart.js",
+  "appMainSha256": "fc95f277144c6affec34ffca700e368f484637c1be96dbcecfb3dba73ade644d",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-litter-create-cover",
+  "publication": "website-studio-navigation",
   "registrationEnabled": false,
-  "release": "v11-web-litter-create-cover-f128f7eb4776",
+  "release": "v11-website-studio-navigation-fc95f277144c",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
