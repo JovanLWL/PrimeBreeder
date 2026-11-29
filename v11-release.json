@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-website-litter-preview-4449dfa88eaa/main.dart.js",
-  "appMainSha256": "4449dfa88eaa9bbcd5e063cebb53b52d8afe47cd2137311841a20ab0d9baa5be",
+  "appMainPath": "/app/bundles/v11-website-litter-placement-6ab2499af2cb/main.dart.js",
+  "appMainSha256": "6ab2499af2cb7f067015159a46c283e2b75b7731efb1c695cf7875bd71ade680",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "website-litter-preview",
+  "publication": "website-litter-placement",
   "registrationEnabled": false,
-  "release": "v11-website-litter-preview-4449dfa88eaa",
+  "release": "v11-website-litter-placement-6ab2499af2cb",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
