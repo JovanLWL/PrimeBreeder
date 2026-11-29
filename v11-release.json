@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-website-puppy-draft-ccca60e07633/main.dart.js",
-  "appMainSha256": "ccca60e076330f0ca6c149625b0c4ed2c884d8f1efa43d4cfa983ae7b0cd27a0",
+  "appMainPath": "/app/bundles/v11-puppy-record-cc32d5063d16/main.dart.js",
+  "appMainSha256": "cc32d5063d16cc5dfc3cd3f2dd33cc52178a06e06ce099c328befd0d3d956057",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "website-puppy-draft",
+  "publication": "puppy-record",
   "registrationEnabled": false,
-  "release": "v11-website-puppy-draft-ccca60e07633",
+  "release": "v11-puppy-record-cc32d5063d16",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
