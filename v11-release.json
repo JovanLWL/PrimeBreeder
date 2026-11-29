@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-website-puppy-birth-date-9b61edee7371/main.dart.js",
-  "appMainSha256": "9b61edee7371bd6d53ae51590471486801b2e0efbdb73870d025210d10922460",
+  "appMainPath": "/app/bundles/v11-website-available-tab-88eb1cefd3f7/main.dart.js",
+  "appMainSha256": "88eb1cefd3f7c2da23a27cf970230ae0c138f1f3f7830c6bb1d9f9b53fe973f7",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "website-puppy-birth-date",
+  "publication": "website-available-tab",
   "registrationEnabled": false,
-  "release": "v11-website-puppy-birth-date-9b61edee7371",
+  "release": "v11-website-available-tab-88eb1cefd3f7",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
