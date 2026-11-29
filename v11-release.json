@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-website-available-tab-88eb1cefd3f7/main.dart.js",
-  "appMainSha256": "88eb1cefd3f7c2da23a27cf970230ae0c138f1f3f7830c6bb1d9f9b53fe973f7",
+  "appMainPath": "/app/bundles/v11-website-dogs-section-009bf7428c89/main.dart.js",
+  "appMainSha256": "009bf7428c89dae8282221dac659e35def5ef1e34b34b5fbec3870462cdf3538",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "website-available-tab",
+  "publication": "website-dogs-section",
   "registrationEnabled": false,
-  "release": "v11-website-available-tab-88eb1cefd3f7",
+  "release": "v11-website-dogs-section-009bf7428c89",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
