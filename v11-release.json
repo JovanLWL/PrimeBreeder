@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-website-contact-privacy-74131d555f0b/main.dart.js",
-  "appMainSha256": "74131d555f0bf147d61018c627ab289a907694865fe22516ba66e40b43cb5dcb",
+  "appMainPath": "/app/bundles/v11-website-dogs-section-009bf7428c89/main.dart.js",
+  "appMainSha256": "009bf7428c89dae8282221dac659e35def5ef1e34b34b5fbec3870462cdf3538",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "website-contact-privacy",
+  "publication": "website-dogs-section",
   "registrationEnabled": false,
-  "release": "v11-website-contact-privacy-74131d555f0b",
+  "release": "v11-website-dogs-section-009bf7428c89",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
