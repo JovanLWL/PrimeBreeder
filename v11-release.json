@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-website-litter-placement-6ab2499af2cb/main.dart.js",
-  "appMainSha256": "6ab2499af2cb7f067015159a46c283e2b75b7731efb1c695cf7875bd71ade680",
+  "appMainPath": "/app/bundles/v11-website-puppy-draft-ccca60e07633/main.dart.js",
+  "appMainSha256": "ccca60e076330f0ca6c149625b0c4ed2c884d8f1efa43d4cfa983ae7b0cd27a0",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "website-litter-placement",
+  "publication": "website-puppy-draft",
   "registrationEnabled": false,
-  "release": "v11-website-litter-placement-6ab2499af2cb",
+  "release": "v11-website-puppy-draft-ccca60e07633",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
