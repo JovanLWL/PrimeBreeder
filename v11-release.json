@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-website-contact-privacy-74131d555f0b-r2/main.dart.js",
-  "appMainSha256": "74131d555f0bf147d61018c627ab289a907694865fe22516ba66e40b43cb5dcb",
+  "appMainPath": "/app/bundles/v11-web-litter-create-cover-f128f7eb4776/main.dart.js",
+  "appMainSha256": "f128f7eb47764dc995c84d259e71d9bddc16d85978b82909b72b3ea9b4f17f4c",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "website-contact-privacy",
+  "publication": "web-litter-create-cover",
   "registrationEnabled": false,
-  "release": "v11-website-contact-privacy-74131d555f0b-r2",
+  "release": "v11-web-litter-create-cover-f128f7eb4776",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
