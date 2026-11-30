@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-website-studio-navigation-fc95f277144c/main.dart.js",
-  "appMainSha256": "fc95f277144c6affec34ffca700e368f484637c1be96dbcecfb3dba73ade644d",
+  "appMainPath": "/app/bundles/v11-website-studio-contact-modern-74e6b6d07083/main.dart.js",
+  "appMainSha256": "74e6b6d07083075844fae7e84a2129cb76e5fda27321d0fdfbeff50e982572f7",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "website-studio-navigation",
+  "publication": "website-studio-contact-modern",
   "registrationEnabled": false,
-  "release": "v11-website-studio-navigation-fc95f277144c",
+  "release": "v11-website-studio-contact-modern-74e6b6d07083",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
