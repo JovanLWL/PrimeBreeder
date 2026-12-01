@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-website-studio-editorial-palette-647e477aef62/main.dart.js",
-  "appMainSha256": "647e477aef6232046a68aa40f4820d5f623e7881b21acf7e541463f266c3df2a",
+  "appMainPath": "/app/bundles/v11-media-read-performance-b0fe3e1eea5c/main.dart.js",
+  "appMainSha256": "b0fe3e1eea5cc1e9d2989ed95063544800ed08d3a4d5f7bcaa61aa3c1f17fec3",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "website-studio-editorial-palette",
+  "publication": "media-read-performance",
   "registrationEnabled": false,
-  "release": "v11-website-studio-editorial-palette-647e477aef62",
+  "release": "v11-media-read-performance-b0fe3e1eea5c",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
