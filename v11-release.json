@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-card-photo-lookahead-10918913529e/main.dart.js",
-  "appMainSha256": "10918913529ede75ffaacb6650c012ddcb70461571b472b29825ae943eb454b2",
+  "appMainPath": "/app/bundles/v11-web-health-photo-lookahead-40f06f18993f/main.dart.js",
+  "appMainSha256": "40f06f18993ffd3fdd88aee5b5db0a5b1b51bf2e8080ea16b019321083f384f5",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-card-photo-lookahead",
+  "publication": "web-health-photo-lookahead",
   "registrationEnabled": false,
-  "release": "v11-web-card-photo-lookahead-10918913529e",
+  "release": "v11-web-health-photo-lookahead-40f06f18993f",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
