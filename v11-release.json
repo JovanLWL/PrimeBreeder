@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-profile-avatar-63bfe5e2ce1d/main.dart.js",
-  "appMainSha256": "63bfe5e2ce1d6494b9ab7cc6832de83ac7cd71e3b2c8ba7a86d57fe6ba3e73c3",
+  "appMainPath": "/app/bundles/v11-web-startup-thumbnails-bf0cb3ee99f4/main.dart.js",
+  "appMainSha256": "bf0cb3ee99f4b427173740fdf36d233e1f0b4b22358a66faf9419392c2505aee",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-profile-avatar",
+  "publication": "web-startup-thumbnails",
   "registrationEnabled": false,
-  "release": "v11-web-profile-avatar-63bfe5e2ce1d",
+  "release": "v11-web-startup-thumbnails-bf0cb3ee99f4",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
