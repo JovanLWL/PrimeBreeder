@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-media-read-performance-b0fe3e1eea5c/main.dart.js",
-  "appMainSha256": "b0fe3e1eea5cc1e9d2989ed95063544800ed08d3a4d5f7bcaa61aa3c1f17fec3",
+  "appMainPath": "/app/bundles/v11-web-profile-avatar-63bfe5e2ce1d/main.dart.js",
+  "appMainSha256": "63bfe5e2ce1d6494b9ab7cc6832de83ac7cd71e3b2c8ba7a86d57fe6ba3e73c3",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "media-read-performance",
+  "publication": "web-profile-avatar",
   "registrationEnabled": false,
-  "release": "v11-media-read-performance-b0fe3e1eea5c",
+  "release": "v11-web-profile-avatar-63bfe5e2ce1d",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
