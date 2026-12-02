@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-owner-media-cache-08ea0ffe20de/main.dart.js",
-  "appMainSha256": "08ea0ffe20de836863e3c368f6bc195c6ea8ad8c7fb07584b8d407d9aeddded2",
+  "appMainPath": "/app/bundles/v11-web-dogs-startup-c686d7f9214a/main.dart.js",
+  "appMainSha256": "c686d7f9214a884baec5866cc2de6f4cf7e6d35ba821573541ebed6629dcee03",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-owner-media-cache",
+  "publication": "web-dogs-startup-thumbnails",
   "registrationEnabled": false,
-  "release": "v11-web-owner-media-cache-08ea0ffe20de",
+  "release": "v11-web-dogs-startup-c686d7f9214a",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
