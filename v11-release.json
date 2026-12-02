@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-dogs-startup-c686d7f9214a/main.dart.js",
-  "appMainSha256": "c686d7f9214a884baec5866cc2de6f4cf7e6d35ba821573541ebed6629dcee03",
+  "appMainPath": "/app/bundles/v11-web-card-photo-lookahead-10918913529e/main.dart.js",
+  "appMainSha256": "10918913529ede75ffaacb6650c012ddcb70461571b472b29825ae943eb454b2",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-dogs-startup-thumbnails",
+  "publication": "web-card-photo-lookahead",
   "registrationEnabled": false,
-  "release": "v11-web-dogs-startup-c686d7f9214a",
+  "release": "v11-web-card-photo-lookahead-10918913529e",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
