@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-health-photo-lookahead-40f06f18993f/main.dart.js",
-  "appMainSha256": "40f06f18993ffd3fdd88aee5b5db0a5b1b51bf2e8080ea16b019321083f384f5",
+  "appMainPath": "/app/bundles/v11-web-final-photo-performance-19f224433e57/main.dart.js",
+  "appMainSha256": "19f224433e57d28773db691ead1866dac8ee21c581d6cc5507ee9e96b6a1aa0b",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-health-photo-lookahead",
+  "publication": "web-final-photo-performance",
   "registrationEnabled": false,
-  "release": "v11-web-health-photo-lookahead-40f06f18993f",
+  "release": "v11-web-final-photo-performance-19f224433e57",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
