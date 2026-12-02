@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-startup-thumbnails-bf0cb3ee99f4/main.dart.js",
-  "appMainSha256": "bf0cb3ee99f4b427173740fdf36d233e1f0b4b22358a66faf9419392c2505aee",
+  "appMainPath": "/app/bundles/v11-web-owner-media-cache-08ea0ffe20de/main.dart.js",
+  "appMainSha256": "08ea0ffe20de836863e3c368f6bc195c6ea8ad8c7fb07584b8d407d9aeddded2",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-startup-thumbnails",
+  "publication": "web-owner-media-cache",
   "registrationEnabled": false,
-  "release": "v11-web-startup-thumbnails-bf0cb3ee99f4",
+  "release": "v11-web-owner-media-cache-08ea0ffe20de",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
