@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-navigation-83957c2387c3/main.dart.js",
-  "appMainSha256": "83957c2387c3a12ac9fa5c45bc49979d7abaae5a01a40c06f004735a61c21689",
+  "appMainPath": "/app/bundles/v11-web-studio-03e476f24bc1/main.dart.js",
+  "appMainSha256": "03e476f24bc1c3d64d377a7d519406c35dd40da6a85bbde0f72d83b6b9c1777e",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-navigation-display",
+  "publication": "web-studio-publish-and-help",
   "registrationEnabled": false,
-  "release": "v11-web-navigation-83957c2387c3",
+  "release": "v11-web-studio-03e476f24bc1",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
