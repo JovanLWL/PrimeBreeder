@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-clinical-4632f86bebd2/main.dart.js",
-  "appMainSha256": "4632f86bebd2900ea978a2d18647a367de95baa452fe447a05a75f8cd7f62598",
+  "appMainPath": "/app/bundles/v11-web-navigation-83957c2387c3/main.dart.js",
+  "appMainSha256": "83957c2387c3a12ac9fa5c45bc49979d7abaae5a01a40c06f004735a61c21689",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-photo-version",
+  "publication": "web-navigation-display",
   "registrationEnabled": false,
-  "release": "v11-web-clinical-4632f86bebd2",
+  "release": "v11-web-navigation-83957c2387c3",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
