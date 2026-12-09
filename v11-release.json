@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-final-photo-performance-19f224433e57/main.dart.js",
-  "appMainSha256": "19f224433e57d28773db691ead1866dac8ee21c581d6cc5507ee9e96b6a1aa0b",
+  "appMainPath": "/app/bundles/v11-web-photo-version-ca0f2a680feb/main.dart.js",
+  "appMainSha256": "ca0f2a680feb2509d64bdd1491ea524be071142eb9d814443fd3e6a950c4a7a5",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-final-photo-performance",
+  "publication": "web-photo-version",
   "registrationEnabled": false,
-  "release": "v11-web-final-photo-performance-19f224433e57",
+  "release": "v11-web-photo-version-ca0f2a680feb",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
