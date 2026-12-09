@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-home-health-811a21687986/main.dart.js",
-  "appMainSha256": "811a2168798647cd269e7ae145ec1f55d3f9be53cf8e66c07ac5020585c9847c",
+  "appMainPath": "/app/bundles/v11-web-clinical-4632f86bebd2/main.dart.js",
+  "appMainSha256": "4632f86bebd2900ea978a2d18647a367de95baa452fe447a05a75f8cd7f62598",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
   "publication": "web-photo-version",
   "registrationEnabled": false,
-  "release": "v11-web-home-health-811a21687986",
+  "release": "v11-web-clinical-4632f86bebd2",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
