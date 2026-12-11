@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-kennel-menu-3ac52113454c/main.dart.js",
-  "appMainSha256": "3ac52113454cfbdd0a67980e639318d9af2394c8b1f6c5ee424d61cccbf14666",
+  "appMainPath": "/app/bundles/v11-web-dashboard-ac8d327cee4b/main.dart.js",
+  "appMainSha256": "ac8d327cee4bab40d2251e5fed5bee84e04755f24212c510fa292263fbbd3f78",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-kennel-menu",
+  "publication": "web-dashboard",
   "registrationEnabled": false,
-  "release": "v11-web-kennel-menu-3ac52113454c",
+  "release": "v11-web-dashboard-ac8d327cee4b",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
