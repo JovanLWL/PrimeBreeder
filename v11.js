@@ -16,3 +16,45 @@ try{const preferred=localStorage.getItem('prime-website-language');if((location.
 
 // Header state observes the existing Firebase session; never redirects visitors.
 import("/v11-auth.js").catch(() => {});
+
+const page = document.documentElement.dataset.page;
+const homeLink = document.querySelector('.header .brand');
+if (homeLink && nav) {
+  const studioLink = document.createElement('a');
+  studioLink.href = homeLink.href.split('#')[0] + '#website-studio';
+  studioLink.textContent = 'Website Studio';
+  nav.firstElementChild.after(studioLink);
+  studioLink.addEventListener('click', closeMenu);
+  const studio = document.getElementById('website-studio');
+  const categoryLinks = [...document.querySelectorAll('.chips a[href^="#"]')];
+  const header = document.querySelector('.header');
+  function mark(link, state) {
+    if (state && link.getAttribute('aria-current') !== state) link.setAttribute('aria-current', state);
+    else if (!state) link.removeAttribute('aria-current');
+  }
+  function updateSection() {
+    const offset = Math.max(0, header.getBoundingClientRect().bottom) + innerHeight * 0.25;
+    const bounds = studio?.getBoundingClientRect();
+    const inStudio = bounds && bounds.top <= offset && bounds.bottom > offset;
+    mark(studioLink, inStudio && 'location');
+    mark(homeLink, page === 'index.html' && !inStudio && 'page');
+    for (const link of categoryLinks) {
+      const section = document.getElementById(link.hash.slice(1));
+      const box = section?.getBoundingClientRect();
+      mark(link, section && !section.hidden && box.top <= offset && box.bottom > offset && 'location');
+    }
+  }
+  for (const link of nav.querySelectorAll('a')) {
+    if (link === studioLink || link.hasAttribute('data-auth-entry')) continue;
+    const path = new URL(link.href).pathname;
+    const toolsSection = path.endsWith('/tools/index.html') && page?.startsWith('tools/');
+    mark(link, path === location.pathname ? 'page' : toolsSection && 'location');
+  }
+  updateSection();
+  if (studio || categoryLinks.length) {
+    addEventListener('scroll', updateSection, { passive: true });
+    addEventListener('resize', updateSection);
+    addEventListener('pageshow', updateSection);
+    search?.addEventListener('input', updateSection);
+  }
+}
