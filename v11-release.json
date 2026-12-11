@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-travel-1b66b6b480e3/main.dart.js",
-  "appMainSha256": "1b66b6b480e359d5cf8deb2af56810de198d9bc35077740c61d1e13189b78255",
+  "appMainPath": "/app/bundles/v11-web-kennel-menu-3ac52113454c/main.dart.js",
+  "appMainSha256": "3ac52113454cfbdd0a67980e639318d9af2394c8b1f6c5ee424d61cccbf14666",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-travel-routes",
+  "publication": "web-kennel-menu",
   "registrationEnabled": false,
-  "release": "v11-web-travel-1b66b6b480e3",
+  "release": "v11-web-kennel-menu-3ac52113454c",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
