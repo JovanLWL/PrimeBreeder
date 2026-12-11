@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-dashboard-ac8d327cee4b/main.dart.js",
+  "appMainPath": "/app/bundles/v11-web-company-101f54543867/main.dart.js",
   "appMainSha256": "ac8d327cee4bab40d2251e5fed5bee84e04755f24212c510fa292263fbbd3f78",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-dashboard",
+  "publication": "web-company-texts",
   "registrationEnabled": false,
-  "release": "v11-web-dashboard-ac8d327cee4b",
+  "release": "v11-web-company-101f54543867",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
