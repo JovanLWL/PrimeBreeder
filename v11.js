@@ -15,7 +15,7 @@ document.querySelector('#language-picker').addEventListener('change',e=>{const l
 try{const preferred=localStorage.getItem('prime-website-language');if((location.pathname==='/'||location.pathname==='/index.html')&&['fr','de','es','it'].includes(preferred)){location.replace('/'+preferred+'/index.html'+location.hash)}else localStorage.setItem('prime-website-language',language)}catch{}
 
 // Header state observes the existing Firebase session; never redirects visitors.
-import("/v11-auth.js").catch(() => {});
+import("/v11-auth.js?v=6b172f594948").catch(() => {});
 
 const page = document.documentElement.dataset.page;
 const homeLink = document.querySelector('.header .brand');
