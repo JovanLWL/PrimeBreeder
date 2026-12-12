@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-record-actions-6e65a1a85b03/main.dart.js",
-  "appMainSha256": "6e65a1a85b032bb7d69cc4d459c78f872e7b4cf1a72c69e07233ab6e5d173bea",
+  "appMainPath": "/app/bundles/v11-web-delete-red-f21b7b458f53/main.dart.js",
+  "appMainSha256": "f21b7b458f5388ba9e2eb363d9f96f90c3052be2d438a097449b21c9c11a3e17",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-record-actions",
+  "publication": "web-delete-red",
   "registrationEnabled": false,
-  "release": "v11-web-record-actions-6e65a1a85b03",
+  "release": "v11-web-delete-red-f21b7b458f53",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
