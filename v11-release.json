@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-company-101f54543867/main.dart.js",
-  "appMainSha256": "ac8d327cee4bab40d2251e5fed5bee84e04755f24212c510fa292263fbbd3f78",
+  "appMainPath": "/app/bundles/v11-web-dog-delete-25624669076c/main.dart.js",
+  "appMainSha256": "25624669076cf11fefb842ddfe707a43031c5dcdea07742200b15dd8b6f814bf",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-company-texts",
+  "publication": "web-dog-delete",
   "registrationEnabled": false,
-  "release": "v11-web-company-101f54543867",
+  "release": "v11-web-dog-delete-25624669076c",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
