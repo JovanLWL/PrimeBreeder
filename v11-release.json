@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-dog-delete-25624669076c/main.dart.js",
-  "appMainSha256": "25624669076cf11fefb842ddfe707a43031c5dcdea07742200b15dd8b6f814bf",
+  "appMainPath": "/app/bundles/v11-web-puppy-saves-a6b9623bc2b4/main.dart.js",
+  "appMainSha256": "a6b9623bc2b4eee684d0cb083bd6a0c7f65e6c5b1e3868893d46b28969942476",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-dog-delete",
+  "publication": "web-puppy-saves",
   "registrationEnabled": false,
-  "release": "v11-web-dog-delete-25624669076c",
+  "release": "v11-web-puppy-saves-a6b9623bc2b4",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
