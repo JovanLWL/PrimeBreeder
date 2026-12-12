@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-edit-buttons-1545843469ee/main.dart.js",
-  "appMainSha256": "1545843469ee889dcd8ac72144c1c72d927d6038d6bf4588229e0688b5b7ac9a",
+  "appMainPath": "/app/bundles/v11-web-food-cal-6fc22f045af9/main.dart.js",
+  "appMainSha256": "6fc22f045af9817b923964a1d618c6c2e7af2c1ac9ecfd9f6be4309be6de2c96",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-edit-buttons",
+  "publication": "web-food-cal",
   "registrationEnabled": false,
-  "release": "v11-web-edit-buttons-1545843469ee",
+  "release": "v11-web-food-cal-6fc22f045af9",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
