@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-photo-fit-4bfd5c250929/main.dart.js",
-  "appMainSha256": "4bfd5c2509299d5c830df23c6c75d9fd1cf5fec2b502db3543bb3fa5edcb5ca3",
+  "appMainPath": "/app/bundles/v11-web-record-actions-6e65a1a85b03/main.dart.js",
+  "appMainSha256": "6e65a1a85b032bb7d69cc4d459c78f872e7b4cf1a72c69e07233ab6e5d173bea",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-photo-fit",
+  "publication": "web-record-actions",
   "registrationEnabled": false,
-  "release": "v11-web-photo-fit-4bfd5c250929",
+  "release": "v11-web-record-actions-6e65a1a85b03",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
