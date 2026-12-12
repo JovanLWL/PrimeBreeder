@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-home-card-order-78bbcccff4e3/main.dart.js",
-  "appMainSha256": "78bbcccff4e3171386f51dbbdb2185a1d4ae1ce66c65eab125b4bd6a7b62d0db",
+  "appMainPath": "/app/bundles/v11-web-brand-pink-b0a2d79f0244/main.dart.js",
+  "appMainSha256": "b0a2d79f0244232787b587153fd4cffe77e0fd63676d72942f024f2aa75d2ee4",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-home-card-order",
+  "publication": "web-brand-pink",
   "registrationEnabled": false,
-  "release": "v11-web-home-card-order-78bbcccff4e3",
+  "release": "v11-web-brand-pink-b0a2d79f0244",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
