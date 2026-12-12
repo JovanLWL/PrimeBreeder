@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-export-update-20d294c5833f/main.dart.js",
-  "appMainSha256": "20d294c5833fb264ef37fdb36c4ba953dd50da63154485004f04e0ac8c669788",
+  "appMainPath": "/app/bundles/v11-web-photo-fit-4bfd5c250929/main.dart.js",
+  "appMainSha256": "4bfd5c2509299d5c830df23c6c75d9fd1cf5fec2b502db3543bb3fa5edcb5ca3",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-export-update",
+  "publication": "web-photo-fit",
   "registrationEnabled": false,
-  "release": "v11-web-export-update-20d294c5833f",
+  "release": "v11-web-photo-fit-4bfd5c250929",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
