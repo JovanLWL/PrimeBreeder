@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-delete-red-f21b7b458f53/main.dart.js",
-  "appMainSha256": "f21b7b458f5388ba9e2eb363d9f96f90c3052be2d438a097449b21c9c11a3e17",
+  "appMainPath": "/app/bundles/v11-web-home-travel-85127c37c341/main.dart.js",
+  "appMainSha256": "85127c37c341834b55be36ae26ed43bb7405a7f4fdb554ab1bec922290fe5620",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-delete-red",
+  "publication": "web-home-travel",
   "registrationEnabled": false,
-  "release": "v11-web-delete-red-f21b7b458f53",
+  "release": "v11-web-home-travel-85127c37c341",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
