@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-buyers-filters-c17ee5e234ea/main.dart.js",
-  "appMainSha256": "c17ee5e234ea5d4816563e0939342ba8a388b01302b30ffdc075150e3be93bb4",
+  "appMainPath": "/app/bundles/v11-web-home-card-order-78bbcccff4e3/main.dart.js",
+  "appMainSha256": "78bbcccff4e3171386f51dbbdb2185a1d4ae1ce66c65eab125b4bd6a7b62d0db",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-buyers-filters",
+  "publication": "web-home-card-order",
   "registrationEnabled": false,
-  "release": "v11-web-buyers-filters-c17ee5e234ea",
+  "release": "v11-web-home-card-order-78bbcccff4e3",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
