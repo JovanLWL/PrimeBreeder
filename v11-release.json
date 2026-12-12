@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-home-layout-7b5671e8929f/main.dart.js",
-  "appMainSha256": "7b5671e8929f8952e3c23b43c1c96bfd5cdbbac23d22b93ae3ce7cba4a9a0fa9",
+  "appMainPath": "/app/bundles/v11-web-buyers-filters-c17ee5e234ea/main.dart.js",
+  "appMainSha256": "c17ee5e234ea5d4816563e0939342ba8a388b01302b30ffdc075150e3be93bb4",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-home-layout",
+  "publication": "web-buyers-filters",
   "registrationEnabled": false,
-  "release": "v11-web-home-layout-7b5671e8929f",
+  "release": "v11-web-buyers-filters-c17ee5e234ea",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
