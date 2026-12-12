@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-direct-actions-b9954f24dfaa/main.dart.js",
-  "appMainSha256": "b9954f24dfaaed3cf450389e581c4456e4571d3b015c40e61dd84ecb1d0494c7",
+  "appMainPath": "/app/bundles/v11-web-export-update-20d294c5833f/main.dart.js",
+  "appMainSha256": "20d294c5833fb264ef37fdb36c4ba953dd50da63154485004f04e0ac8c669788",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-direct-actions",
+  "publication": "web-export-update",
   "registrationEnabled": false,
-  "release": "v11-web-direct-actions-b9954f24dfaa",
+  "release": "v11-web-export-update-20d294c5833f",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
