@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-home-travel-85127c37c341/main.dart.js",
-  "appMainSha256": "85127c37c341834b55be36ae26ed43bb7405a7f4fdb554ab1bec922290fe5620",
+  "appMainPath": "/app/bundles/v11-web-home-layout-7b5671e8929f/main.dart.js",
+  "appMainSha256": "7b5671e8929f8952e3c23b43c1c96bfd5cdbbac23d22b93ae3ce7cba4a9a0fa9",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-home-travel",
+  "publication": "web-home-layout",
   "registrationEnabled": false,
-  "release": "v11-web-home-travel-85127c37c341",
+  "release": "v11-web-home-layout-7b5671e8929f",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
