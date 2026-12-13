@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-scanner-parity-62c296227a12/main.dart.js",
-  "appMainSha256": "62c296227a123c00624b8f81e5b1baf403d2f8d2844e7dddfdfde866dae8129d",
+  "appMainPath": "/app/bundles/v11-web-final-tools-c736738f4103/main.dart.js",
+  "appMainSha256": "c736738f4103a5e21845e23a3f64b048e9b1f984acbc39f40cb18b9a32880388",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-scanner-parity",
+  "publication": "web-final-tools",
   "registrationEnabled": false,
-  "release": "v11-web-scanner-parity-62c296227a12",
+  "release": "v11-web-final-tools-c736738f4103",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
