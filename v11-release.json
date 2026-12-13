@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-litter-costs-824f85d6803d/main.dart.js",
-  "appMainSha256": "824f85d6803df0eb510c3df52b5ae9dfda4036e58fd22480d27608bd71ffa7ed",
+  "appMainPath": "/app/bundles/v11-web-more-admin-fb98f7b35c6c/main.dart.js",
+  "appMainSha256": "fb98f7b35c6c926f84fe9e55f3c2156db68b70caf0052680afe0e93c1c54ba7d",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-litter-costs",
+  "publication": "web-more-admin",
   "registrationEnabled": false,
-  "release": "v11-web-litter-costs-824f85d6803d",
+  "release": "v11-web-more-admin-fb98f7b35c6c",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
