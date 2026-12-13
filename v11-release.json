@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-icon-refresh-0ba084e97d59/main.dart.js",
-  "appMainSha256": "0ba084e97d591751865cf8f6c2b268457519fb93df4a1ec3af79ea8409bb51e0",
+  "appMainPath": "/app/bundles/v11-web-food-icons-d5d308a65fd9/main.dart.js",
+  "appMainSha256": "d5d308a65fd9006005009450b154ce945c4262f2bad76e000e0a5c3a368ec3b8",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-icon-refresh",
+  "publication": "web-food-icons",
   "registrationEnabled": false,
-  "release": "v11-web-icon-refresh-0ba084e97d59",
+  "release": "v11-web-food-icons-d5d308a65fd9",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
