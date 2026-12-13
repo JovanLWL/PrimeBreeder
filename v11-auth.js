@@ -33,6 +33,12 @@ function render(user) {
     link.textContent = ready ? (isProfile ? profile : open) : login;
     link.href = appUrl + (ready ? (isProfile ? '#/profile' : '#/dashboard') : '#/sign-in');
   }
+  for (const link of document.querySelectorAll('[data-register]')) {
+    link.dataset.initial ??= link.textContent;
+    link.textContent = ready ? document.documentElement.dataset.dashboard : link.dataset.initial;
+    link.href = appUrl + (ready ? '#/dashboard' : '#/register');
+  }
+  for(const guest of document.querySelectorAll('[data-guest]')) guest.hidden = !!ready;
   nav.classList.toggle('session-ready', !!ready);
   button.hidden = !user;
   feedback.textContent = '';

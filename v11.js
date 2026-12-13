@@ -15,7 +15,7 @@ document.querySelector('#language-picker').addEventListener('change',e=>{const l
 try{const preferred=localStorage.getItem('prime-website-language');if((location.pathname==='/'||location.pathname==='/index.html')&&['fr','de','es','it'].includes(preferred)){location.replace('/'+preferred+'/index.html'+location.hash)}else localStorage.setItem('prime-website-language',language)}catch{}
 
 // Header state observes the existing Firebase session; never redirects visitors.
-import("/v11-auth.js?v=6b172f594948").catch(() => {});
+import("/v11-auth.js?v=00f872650329").catch(() => {});
 
 const page = document.documentElement.dataset.page;
 const homeLink = document.querySelector('.header .brand');
@@ -57,4 +57,21 @@ if (homeLink && nav) {
     addEventListener('pageshow', updateSection);
     search?.addEventListener('input', updateSection);
   }
+}
+
+for (const control of document.querySelectorAll('[data-demo]')) {
+  control.addEventListener('click', () => {
+    for (const option of document.querySelectorAll('[data-demo]')) {
+      option.setAttribute('aria-pressed', String(option === control));
+      document.getElementById(option.getAttribute('aria-controls')).hidden = option !== control;
+    }
+  });
+}
+for (const button of document.querySelectorAll('[data-period]')) {
+  button.addEventListener('click', () => {
+    for (const option of document.querySelectorAll('[data-period]'))
+      option.setAttribute('aria-pressed', String(option === button));
+    for (const amount of document.querySelectorAll('[data-bill]'))
+      amount.hidden = amount.dataset.bill !== button.dataset.period;
+  });
 }
