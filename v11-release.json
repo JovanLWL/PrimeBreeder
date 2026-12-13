@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-password-eye-7bd374ec8281/main.dart.js",
-  "appMainSha256": "7bd374ec82816bcb5235f1cf4079496fc10ce7d4411a04589df72468afb4c6f1",
+  "appMainPath": "/app/bundles/v11-web-profile-location-7cf189bfa70b/main.dart.js",
+  "appMainSha256": "7cf189bfa70bd8c0b180a1b1eea547c8d8c215ad2e3a4fedda1d0f3053d0625a",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-password-eye",
+  "publication": "web-profile-location",
   "registrationEnabled": false,
-  "release": "v11-web-password-eye-7bd374ec8281",
+  "release": "v11-web-profile-location-7cf189bfa70b",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
