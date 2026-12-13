@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-puppy-colors-bf5c9f9e2122/main.dart.js",
-  "appMainSha256": "bf5c9f9e212217115ded6b9dbbb8f4b8147969f4274bb7e7a724fba6e6f2588f",
+  "appMainPath": "/app/bundles/v11-web-icon-refresh-0ba084e97d59/main.dart.js",
+  "appMainSha256": "0ba084e97d591751865cf8f6c2b268457519fb93df4a1ec3af79ea8409bb51e0",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-puppy-colors",
+  "publication": "web-icon-refresh",
   "registrationEnabled": false,
-  "release": "v11-web-puppy-colors-bf5c9f9e2122",
+  "release": "v11-web-icon-refresh-0ba084e97d59",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
