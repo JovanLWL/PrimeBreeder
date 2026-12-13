@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-growth-charts-4268ba4b4c24/main.dart.js",
-  "appMainSha256": "4268ba4b4c24614eac969ae7c3f98d675c9f32fffe606b0e32d5428de6e6c172",
+  "appMainPath": "/app/bundles/v11-web-puppy-colors-bf5c9f9e2122/main.dart.js",
+  "appMainSha256": "bf5c9f9e212217115ded6b9dbbb8f4b8147969f4274bb7e7a724fba6e6f2588f",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-growth-charts",
+  "publication": "web-puppy-colors",
   "registrationEnabled": false,
-  "release": "v11-web-growth-charts-4268ba4b4c24",
+  "release": "v11-web-puppy-colors-bf5c9f9e2122",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
