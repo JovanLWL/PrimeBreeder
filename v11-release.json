@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-text-copy-9d1c519197ba/main.dart.js",
-  "appMainSha256": "9d1c519197bab3f5d389e5bd559c638cb73b9aa3933379df5bba272347462910",
+  "appMainPath": "/app/bundles/v11-web-copy-shortcuts-f57723c3997a/main.dart.js",
+  "appMainSha256": "f57723c3997a0e1a75dd8e602bab7d369ec4eef308e93de4b75cb6ed5b88176b",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-text-copy",
+  "publication": "web-copy-shortcuts",
   "registrationEnabled": false,
-  "release": "v11-web-text-copy-9d1c519197ba",
+  "release": "v11-web-copy-shortcuts-f57723c3997a",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
