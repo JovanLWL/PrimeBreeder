@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-profile-location-7cf189bfa70b/main.dart.js",
-  "appMainSha256": "7cf189bfa70bd8c0b180a1b1eea547c8d8c215ad2e3a4fedda1d0f3053d0625a",
+  "appMainPath": "/app/bundles/v11-web-text-copy-9d1c519197ba/main.dart.js",
+  "appMainSha256": "9d1c519197bab3f5d389e5bd559c638cb73b9aa3933379df5bba272347462910",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-profile-location",
+  "publication": "web-text-copy",
   "registrationEnabled": false,
-  "release": "v11-web-profile-location-7cf189bfa70b",
+  "release": "v11-web-text-copy-9d1c519197ba",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
