@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-litter-chart-filters-771028f599a0/main.dart.js",
-  "appMainSha256": "771028f599a0e0e9485889f1a2d1c0921c68ed035a274cfa7ec02d3ff0963d63",
+  "appMainPath": "/app/bundles/v11-web-save-and-back-106a64966e17/main.dart.js",
+  "appMainSha256": "106a64966e176a9d485e14edbf2e302c21ce3f703e374519697d2ff78d8c9ca3",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-litter-chart-filters",
+  "publication": "web-save-and-back",
   "registrationEnabled": false,
-  "release": "v11-web-litter-chart-filters-771028f599a0",
+  "release": "v11-web-save-and-back-106a64966e17",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
