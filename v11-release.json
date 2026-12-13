@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-final-tools-c736738f4103/main.dart.js",
-  "appMainSha256": "c736738f4103a5e21845e23a3f64b048e9b1f984acbc39f40cb18b9a32880388",
+  "appMainPath": "/app/bundles/v11-web-breed-selection-486f87d0377e/main.dart.js",
+  "appMainSha256": "486f87d0377e59b876448f74257cefa2a7d74b88e5e5c919e1343381a27c7922",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-final-tools",
+  "publication": "web-breed-selection",
   "registrationEnabled": false,
-  "release": "v11-web-final-tools-c736738f4103",
+  "release": "v11-web-breed-selection-486f87d0377e",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
