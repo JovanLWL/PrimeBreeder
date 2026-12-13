@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-food-cal-6fc22f045af9/main.dart.js",
-  "appMainSha256": "6fc22f045af9817b923964a1d618c6c2e7af2c1ac9ecfd9f6be4309be6de2c96",
+  "appMainPath": "/app/bundles/v11-web-growth-charts-4268ba4b4c24/main.dart.js",
+  "appMainSha256": "4268ba4b4c24614eac969ae7c3f98d675c9f32fffe606b0e32d5428de6e6c172",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-food-cal",
+  "publication": "web-growth-charts",
   "registrationEnabled": false,
-  "release": "v11-web-food-cal-6fc22f045af9",
+  "release": "v11-web-growth-charts-4268ba4b4c24",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
