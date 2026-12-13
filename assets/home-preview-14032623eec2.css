@@ -1,0 +1,70 @@
+/* The Home screenshot has the same app controls and card labels in both themes. */
+.hero.pb-hero:has(.home-preview) {
+  align-items: center;
+  row-gap: clamp(20px, 2.25vw, 32px);
+}
+.home-preview {
+  margin: 0;
+  width: min(100%, 544px);
+  justify-self: center;
+  aspect-ratio: 544 / 500;
+  border-radius: 24px;
+  background: var(--bg) var(--wide-light) center / contain no-repeat;
+  box-shadow: 0 0 0 1px var(--border), 0 16px 46px -16px rgba(23,55,99,.24);
+}
+[data-theme=dark] .home-preview {
+  background-image: var(--wide-dark);
+  box-shadow: 0 0 0 1px var(--border), 0 18px 50px -16px rgba(0,0,0,.52);
+}
+@media (min-width: 851px) and (max-height: 825px) {
+  .hero.pb-hero:has(.home-preview) { padding-block: 24px 32px; row-gap: 18px; }
+  .pb-hero:has(.home-preview) .eyebrow { margin-bottom: 10px; }
+  .home-preview { max-width: clamp(420px, calc(100vh - 285px), 538px); }
+}
+@media (width < 851px) {
+  .hero.pb-hero:has(.home-preview) { grid-template-columns: minmax(0, 1fr); }
+}
+@media (width < 520px) {
+  .home-preview {
+    width: min(100%, 384px);
+    aspect-ratio: 384 / 590;
+    background-image: var(--compact-light);
+    border-radius: 20px;
+  }
+  [data-theme=dark] .home-preview { background-image: var(--compact-dark); }
+}
+
+html[lang="en"] .home-preview {
+  --wide-light: url("home-en-light-wide-9831165fc214.webp");
+  --compact-light: url("home-en-light-compact-25073a85bc64.webp");
+  --wide-dark: url("home-en-dark-wide-789750ace4f9.webp");
+  --compact-dark: url("home-en-dark-compact-6d313887a9b1.webp");
+}
+
+html[lang="de"] .home-preview {
+  --wide-light: url("home-de-light-wide-b71e52ffe1b9.webp");
+  --compact-light: url("home-de-light-compact-2a662f9a4da5.webp");
+  --wide-dark: url("home-de-dark-wide-4e84ca5cf6a7.webp");
+  --compact-dark: url("home-de-dark-compact-280e3dd3f3e4.webp");
+}
+
+html[lang="es"] .home-preview {
+  --wide-light: url("home-es-light-wide-8dc227979959.webp");
+  --compact-light: url("home-es-light-compact-bfa191dc0e63.webp");
+  --wide-dark: url("home-es-dark-wide-75ccdec7f49a.webp");
+  --compact-dark: url("home-es-dark-compact-1f2654f8a79f.webp");
+}
+
+html[lang="fr"] .home-preview {
+  --wide-light: url("home-fr-light-wide-4b1d0512634a.webp");
+  --compact-light: url("home-fr-light-compact-255e3c4f7a16.webp");
+  --wide-dark: url("home-fr-dark-wide-cd45d2670cb4.webp");
+  --compact-dark: url("home-fr-dark-compact-437814b060be.webp");
+}
+
+html[lang="it"] .home-preview {
+  --wide-light: url("home-it-light-wide-29c9ad611fe0.webp");
+  --compact-light: url("home-it-light-compact-1b4f0851d03e.webp");
+  --wide-dark: url("home-it-dark-wide-7d1d9ecaeee2.webp");
+  --compact-dark: url("home-it-dark-compact-adaf5ff05664.webp");
+}
