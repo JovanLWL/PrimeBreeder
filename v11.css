@@ -30,7 +30,7 @@
 
 /* Brand signature is independent of translated editorial content. */
 .brand-signature{padding-block:64px 24px;text-align:center;border-top:1px solid var(--border)}
-.brand-signature img{object-fit:contain;margin-bottom:20px}
+.brand-signature img{display:block;width:clamp(112px,12vw,160px);height:auto;margin:0 auto 4px;object-fit:contain}
 .brand-signature h2{max-width:780px;margin:0 auto;font-size:clamp(1.8rem,3.5vw,3.3rem);letter-spacing:-.045em;line-height:1.15}
 .final-cta{padding-block:12px 72px}.final-cta .hero-actions{justify-content:center}
 @media(max-width:600px){.brand-signature{padding-top:40px}.final-cta{padding-bottom:44px}}
@@ -45,7 +45,7 @@
 .studio-intro { display: flex; align-items: flex-start; gap: clamp(18px, 4vw, 52px); }
 .studio-mark { flex: none; width: clamp(76px, 10vw, 124px); height: auto; }
 .studio-intro .section-heading { margin-bottom: 0; }
-.header [aria-current], .chips a[aria-current] { color: var(--action); background: var(--tint); box-shadow: inset 0 -3px var(--action); border-radius: 4px; }
+.header .links a[aria-current], .chips a[aria-current] { color: var(--action); background: var(--tint); box-shadow: inset 0 -3px var(--action); border-radius: 4px; }
 .links a { padding: 5px 7px; }
 @media (max-width: 760px) {
   .studio-intro { flex-direction: column; }
@@ -66,6 +66,8 @@
 @media(max-width:760px) { .session-exit { text-align:start; padding:12px; } }
 
 /* Prime Breeder public tour and pricing */
+.header .brand{color:#000}
+:root[data-theme=dark] .header .brand{color:#fff}
 [hidden]{display:none!important}
 :focus-visible{outline:3px solid var(--action);outline-offset:4px}
 .nav,.links{flex-wrap:wrap}
