@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-finance-update-3bd6b2c18192/main.dart.js",
-  "appMainSha256": "3bd6b2c18192675dc79beb4780bf7e84181d9da2d7a1cd3458f007d6b7a86f88",
+  "appMainPath": "/app/bundles/v11-web-litter-costs-824f85d6803d/main.dart.js",
+  "appMainSha256": "824f85d6803df0eb510c3df52b5ae9dfda4036e58fd22480d27608bd71ffa7ed",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-finance-update",
+  "publication": "web-litter-costs",
   "registrationEnabled": false,
-  "release": "v11-web-finance-update-3bd6b2c18192",
+  "release": "v11-web-litter-costs-824f85d6803d",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
