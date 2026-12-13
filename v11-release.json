@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-more-admin-fb98f7b35c6c/main.dart.js",
-  "appMainSha256": "fb98f7b35c6c926f84fe9e55f3c2156db68b70caf0052680afe0e93c1c54ba7d",
+  "appMainPath": "/app/bundles/v11-web-password-eye-7bd374ec8281/main.dart.js",
+  "appMainSha256": "7bd374ec82816bcb5235f1cf4079496fc10ce7d4411a04589df72468afb4c6f1",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-more-admin",
+  "publication": "web-password-eye",
   "registrationEnabled": false,
-  "release": "v11-web-more-admin-fb98f7b35c6c",
+  "release": "v11-web-password-eye-7bd374ec8281",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
