@@ -1,0 +1,5 @@
+.pb-analytics-settings{position:fixed;z-index:900;right:1rem;bottom:1rem;max-width:min(24rem,calc(100vw - 2rem));background:#15203a;color:#fff;border:1px solid #8797b8;border-radius:.75rem;box-shadow:0 4px 14px #0005;font:15px/1.45 system-ui,sans-serif}
+.pb-analytics-settings summary,.pb-analytics-settings div{padding:.65rem .9rem}
+.pb-analytics-settings summary{cursor:pointer}
+.pb-analytics-settings p{margin:0 0 .75rem}
+.pb-analytics-settings button{background:#fff;color:#15203a;border:1px solid #8797b8;border-radius:.45rem;padding:.45rem .8rem;margin:0 .45rem .2rem 0;cursor:pointer;font:inherit}
