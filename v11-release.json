@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-privacy-choices-f653c87f7f76/main.dart.js",
-  "appMainSha256": "f653c87f7f76cec129391e000116929cbe8519573e261edfc0aca984a37a6566",
+  "appMainPath": "/app/bundles/v11-web-facebook-connection-7032e7e87854/main.dart.js",
+  "appMainSha256": "7032e7e878542b4b8b6ef5775a5511f7cc544e1b01c13b5a9ce79c02c339b1e0",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-privacy-choices",
+  "publication": "web-facebook-connection",
   "registrationEnabled": false,
-  "release": "v11-web-privacy-choices-f653c87f7f76",
+  "release": "v11-web-facebook-connection-7032e7e87854",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
