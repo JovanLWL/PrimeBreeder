@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-us-market-02a9ac78a733/main.dart.js",
-  "appMainSha256": "02a9ac78a73347d7e6dde96bf27e2ecaf4e4012b44b0b4350d8aa7c89238889b",
+  "appMainPath": "/app/bundles/v11-web-fci-pref-e5ea473a7ab9/main.dart.js",
+  "appMainSha256": "e5ea473a7ab9fdc6aa5285ffde3f904a040295c03f003bc761b88beeddbc7074",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-us-market",
+  "publication": "web-fci-pref",
   "registrationEnabled": false,
-  "release": "v11-web-us-market-02a9ac78a733",
+  "release": "v11-web-fci-pref-e5ea473a7ab9",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
