@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-pedigree-scan-button-d980fbf7bb62/main.dart.js",
-  "appMainSha256": "d980fbf7bb624669ca892c3533afc16251bf4c6fdd5a879115cc8f3309556591",
+  "appMainPath": "/app/bundles/v11-web-us-market-02a9ac78a733/main.dart.js",
+  "appMainSha256": "02a9ac78a73347d7e6dde96bf27e2ecaf4e4012b44b0b4350d8aa7c89238889b",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-pedigree-scan-button",
+  "publication": "web-us-market",
   "registrationEnabled": false,
-  "release": "v11-web-pedigree-scan-button-d980fbf7bb62",
+  "release": "v11-web-us-market-02a9ac78a733",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
