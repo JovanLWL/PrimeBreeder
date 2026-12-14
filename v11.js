@@ -11,8 +11,6 @@ menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenu();if(document.activeElement.closest('#navigation'))menu.focus()}});
 nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
 const search=$('#tool-search');if(search)search.addEventListener('input',()=>{let n=0;const q=search.value.trim().toLocaleLowerCase(language);document.querySelectorAll('.tool-category .tool').forEach(t=>{t.hidden=!t.textContent.toLocaleLowerCase(language).includes(q);if(!t.hidden)n++});document.querySelectorAll('.tool-category').forEach(c=>c.hidden=![...c.querySelectorAll('.tool')].some(t=>!t.hidden));const singular={en:'tool found',fr:'outil trouvé',de:'Werkzeug gefunden',es:'herramienta encontrada',it:'strumento trovato'};$('#search-count').textContent=`${n} ${n===1?singular[language]:words[4]}`;$('#no-tools').hidden=n!==0});
-document.querySelector('#language-picker').addEventListener('change',e=>{const l=e.target.value;if(!['en','fr','de','es','it'].includes(l))return;try{localStorage.setItem('prime-website-language',l)}catch{}location.assign((l==='en'?'':'/'+l)+'/'+document.documentElement.dataset.page+location.hash)});
-try{const preferred=localStorage.getItem('prime-website-language');if((location.pathname==='/'||location.pathname==='/index.html')&&['fr','de','es','it'].includes(preferred)){location.replace('/'+preferred+'/index.html'+location.hash)}else localStorage.setItem('prime-website-language',language)}catch{}
 
 // Header state observes the existing Firebase session; never redirects visitors.
 import("/v11-auth.js?v=00f872650329").catch(() => {});
