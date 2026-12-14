@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-us-measurements-bbba1f62fb01/main.dart.js",
-  "appMainSha256": "bbba1f62fb01111bbfed238d0eb2efdecbdaa5b78e779b37ebc4d8dda9c40392",
+  "appMainPath": "/app/bundles/v11-web-pedigree-scan-button-d980fbf7bb62/main.dart.js",
+  "appMainSha256": "d980fbf7bb624669ca892c3533afc16251bf4c6fdd5a879115cc8f3309556591",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-us-measurements",
+  "publication": "web-pedigree-scan-button",
   "registrationEnabled": false,
-  "release": "v11-web-us-measurements-bbba1f62fb01",
+  "release": "v11-web-pedigree-scan-button-d980fbf7bb62",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
