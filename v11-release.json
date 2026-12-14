@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-legal-languages-b7076157c74e/main.dart.js",
-  "appMainSha256": "486f87d0377e59b876448f74257cefa2a7d74b88e5e5c919e1343381a27c7922",
+  "appMainPath": "/app/bundles/v11-web-us-measurements-bbba1f62fb01/main.dart.js",
+  "appMainSha256": "bbba1f62fb01111bbfed238d0eb2efdecbdaa5b78e779b37ebc4d8dda9c40392",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-legal-languages",
+  "publication": "web-us-measurements",
   "registrationEnabled": false,
-  "release": "v11-web-legal-languages-b7076157c74e",
+  "release": "v11-web-us-measurements-bbba1f62fb01",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
