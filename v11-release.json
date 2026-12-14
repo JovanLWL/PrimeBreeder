@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-breed-selection-486f87d0377e/main.dart.js",
+  "appMainPath": "/app/bundles/v11-web-legal-texts-1521699c2817/main.dart.js",
   "appMainSha256": "486f87d0377e59b876448f74257cefa2a7d74b88e5e5c919e1343381a27c7922",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-breed-selection",
+  "publication": "web-legal-texts",
   "registrationEnabled": false,
-  "release": "v11-web-breed-selection-486f87d0377e",
+  "release": "v11-web-legal-texts-1521699c2817",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
