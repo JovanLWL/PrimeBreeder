@@ -12,9 +12,25 @@
   const [title, description, allow, decline] = labels[document.documentElement.lang] || labels.en;
   let choice;
   try { choice = localStorage.getItem(key); } catch (_) {}
+  const signal = navigator.globalPrivacyControl === true ||
+    [navigator.doNotTrack, window.doNotTrack, navigator.msDoNotTrack].some(v => v === '1' || v === 'yes');
+  function clearAnalytics() {
+    window['ga-disable-' + id] = true;
+    for (const cookie of ['_ga', '_ga_' + id.slice(2)]) {
+      try {
+        document.cookie = cookie + '=; Max-Age=0; Path=/';
+        document.cookie = cookie + '=; Max-Age=0; Path=/; Domain=primebreeder.net';
+      } catch (_) {}
+    }
+  }
+  if (signal) {
+    choice = 'no';
+    try { localStorage.setItem(key, choice); } catch (_) {}
+    clearAnalytics();
+  }
   let initialized = false;
   function start() {
-    if (initialized) return;
+    if (signal || initialized) return;
     initialized = true;
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
@@ -39,10 +55,11 @@
   summary.textContent = title;
   const panel = document.createElement('div');
   const text = document.createElement('p');
-  text.textContent = description;
+  text.textContent = signal ? 'Analytics is off because your browser sent a privacy signal (GPC or Do Not Track).' : description;
   panel.append(text);
   for (const [value, label] of [['yes', allow], ['no', decline]]) {
     const button = document.createElement('button');
+    if (signal && value === 'yes') continue;
     button.type = 'button';
     button.textContent = label;
     button.addEventListener('click', () => {
@@ -50,12 +67,7 @@
       try { localStorage.setItem(key, value); } catch (_) {}
       window['ga-disable-' + id] = value !== 'yes';
       if (value === 'yes') start();
-      if (value === 'no') {
-        for (const cookie of ['_ga', '_ga_' + id.slice(2)]) {
-          document.cookie = cookie + '=; Max-Age=0; Path=/';
-          document.cookie = cookie + '=; Max-Age=0; Path=/; Domain=primebreeder.net';
-        }
-      }
+      if (value === 'no') clearAnalytics();
       settings.open = false;
       summary.focus();
     });
