@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-facebook-connection-7032e7e87854/main.dart.js",
-  "appMainSha256": "7032e7e878542b4b8b6ef5775a5511f7cc544e1b01c13b5a9ce79c02c339b1e0",
+  "appMainPath": "/app/bundles/v11-web-us105-f5c5fe86ae17/main.dart.js",
+  "appMainSha256": "f5c5fe86ae178a9008af168fd5d3bf569ba66e239b3e86638cb22b80256ae552",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-facebook-connection",
+  "publication": "web-us105",
   "registrationEnabled": false,
-  "release": "v11-web-facebook-connection-7032e7e87854",
+  "release": "v11-web-us105-f5c5fe86ae17",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
