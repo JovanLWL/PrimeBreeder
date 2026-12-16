@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-puppy-routes-048f8e5c53ec/main.dart.js",
-  "appMainSha256": "048f8e5c53ecd1131ea7984b317b9153691c60acab91e073a5fdaf55a55264cd",
+  "appMainPath": "/app/bundles/v11-web-canine-dna-96f1252bb53e/main.dart.js",
+  "appMainSha256": "96f1252bb53e78169cc7c9775b06f2e43fe64264023619e23e7d01da312168a2",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-puppy-routes",
+  "publication": "web-canine-dna",
   "registrationEnabled": false,
-  "release": "v11-web-puppy-routes-048f8e5c53ec",
+  "release": "v11-web-canine-dna-96f1252bb53e",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
