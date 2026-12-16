@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-mk-pedigree-83fda50fedc4/main.dart.js",
-  "appMainSha256": "83fda50fedc4b46e0b52c3f0539b05b3720bd3d5659006660954d1e190ad92da",
+  "appMainPath": "/app/bundles/v11-web-puppy-sync-91a1d0ca97da/main.dart.js",
+  "appMainSha256": "91a1d0ca97da02eeabb2224eef1f27d80d6bb38f9ab83b682492190dae431891",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-mk-pedigree",
+  "publication": "web-puppy-sync",
   "registrationEnabled": false,
-  "release": "v11-web-mk-pedigree-83fda50fedc4",
+  "release": "v11-web-puppy-sync-91a1d0ca97da",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
