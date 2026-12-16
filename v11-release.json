@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-scanner-detail-e831b33aba18/main.dart.js",
-  "appMainSha256": "e831b33aba1823892a30132f500c800d53cf8d1c0251612ba35850202d066a9c",
+  "appMainPath": "/app/bundles/v11-web-scanner-branches-9af2829f221a/main.dart.js",
+  "appMainSha256": "9af2829f221aa383cca74626bf3ec8aff8cd24c731d9998f72d3c09a18e06c5e",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-scanner-detail",
+  "publication": "web-scanner-branches",
   "registrationEnabled": false,
-  "release": "v11-web-scanner-detail-e831b33aba18",
+  "release": "v11-web-scanner-branches-9af2829f221a",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
