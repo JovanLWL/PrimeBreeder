@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-canine-dna-96f1252bb53e/main.dart.js",
-  "appMainSha256": "96f1252bb53e78169cc7c9775b06f2e43fe64264023619e23e7d01da312168a2",
+  "appMainPath": "/app/bundles/v11-web-dna-search-599a62f771a9/main.dart.js",
+  "appMainSha256": "599a62f771a9543746f406dadaed150231baba4a9f69c4ed914d9ef4398e44ce",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-canine-dna",
+  "publication": "web-dna-search",
   "registrationEnabled": false,
-  "release": "v11-web-canine-dna-96f1252bb53e",
+  "release": "v11-web-dna-search-599a62f771a9",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
