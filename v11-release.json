@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-us105-f5c5fe86ae17/main.dart.js",
-  "appMainSha256": "f5c5fe86ae178a9008af168fd5d3bf569ba66e239b3e86638cb22b80256ae552",
+  "appMainPath": "/app/bundles/v11-web-puppy-routes-048f8e5c53ec/main.dart.js",
+  "appMainSha256": "048f8e5c53ecd1131ea7984b317b9153691c60acab91e073a5fdaf55a55264cd",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-us105",
+  "publication": "web-puppy-routes",
   "registrationEnabled": false,
-  "release": "v11-web-us105-f5c5fe86ae17",
+  "release": "v11-web-puppy-routes-048f8e5c53ec",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
