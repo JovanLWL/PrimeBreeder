@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-puppy-sync-91a1d0ca97da/main.dart.js",
-  "appMainSha256": "91a1d0ca97da02eeabb2224eef1f27d80d6bb38f9ab83b682492190dae431891",
+  "appMainPath": "/app/bundles/v11-web-scanner-detail-e831b33aba18/main.dart.js",
+  "appMainSha256": "e831b33aba1823892a30132f500c800d53cf8d1c0251612ba35850202d066a9c",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-puppy-sync",
+  "publication": "web-scanner-detail",
   "registrationEnabled": false,
-  "release": "v11-web-puppy-sync-91a1d0ca97da",
+  "release": "v11-web-scanner-detail-e831b33aba18",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
