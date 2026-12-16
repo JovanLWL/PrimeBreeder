@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-dna-search-599a62f771a9/main.dart.js",
-  "appMainSha256": "599a62f771a9543746f406dadaed150231baba4a9f69c4ed914d9ef4398e44ce",
+  "appMainPath": "/app/bundles/v11-web-dna-labs-ff84ccb04f37/main.dart.js",
+  "appMainSha256": "ff84ccb04f3739abdbe29c03e9d68ae2ab3054257877dc69004beea00c930412",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-dna-search",
+  "publication": "web-dna-labs",
   "registrationEnabled": false,
-  "release": "v11-web-dna-search-599a62f771a9",
+  "release": "v11-web-dna-labs-ff84ccb04f37",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
