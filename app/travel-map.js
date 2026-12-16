@@ -21,5 +21,25 @@
   frame.referrerPolicy = 'strict-origin-when-cross-origin';
   frame.allowFullscreen = true;
   frame.src = 'https://www.google.com/maps/embed/v1/directions?' + params;
-  document.body.replaceChildren(frame);
+  // Plan time is informational only. It stays in this page's fragment and
+  // is never sent to Google or used to overwrite the itinerary.
+  const copy = {
+    en: ['Planned drive', 'Google Maps estimates travel time separately. Your trip plan stays unchanged.'],
+    es: ['Tiempo de conducción previsto', 'Google Maps calcula su propia estimación. El plan de viaje no cambia.'],
+    fr: ['Temps de conduite prévu', 'Google Maps calcule sa propre estimation. Votre trajet prévu reste inchangé.'],
+    it: ['Tempo di guida previsto', 'Google Maps calcola una stima separata. Il piano di viaggio non cambia.'],
+    de: ['Geplante Fahrzeit', 'Google Maps schätzt die Fahrzeit separat. Deine Reiseplanung bleibt unverändert.']
+  }[language];
+  const note = document.createElement('header');
+  const seconds = args.get('planSeconds');
+  if (/^[1-9][0-9]{0,8}$/.test(seconds)) {
+    const minutes = Math.round(Number(seconds) / 60);
+    const label = document.createElement('strong');
+    const hours = minutes >= 60 ? Math.floor(minutes / 60) + ' h ' : '';
+    label.textContent = copy[0] + ' · ' + hours +
+      (minutes === 0 ? '< 1' : minutes % 60) + ' min';
+    note.append(label);
+  }
+  note.append(document.createTextNode(copy[1]));
+  document.body.replaceChildren(note, frame);
 })();
