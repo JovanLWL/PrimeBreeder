@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-embark-a90bd6a6072b/main.dart.js",
-  "appMainSha256": "a90bd6a6072b763632997832204fe33d24082eccf93eadf9e4277e544f85b83d",
+  "appMainPath": "/app/bundles/v11-web-mk-pedigree-83fda50fedc4/main.dart.js",
+  "appMainSha256": "83fda50fedc4b46e0b52c3f0539b05b3720bd3d5659006660954d1e190ad92da",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-embark",
+  "publication": "web-mk-pedigree",
   "registrationEnabled": false,
-  "release": "v11-web-embark-a90bd6a6072b",
+  "release": "v11-web-mk-pedigree-83fda50fedc4",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
