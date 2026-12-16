@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-dna-labs-ff84ccb04f37/main.dart.js",
-  "appMainSha256": "ff84ccb04f3739abdbe29c03e9d68ae2ab3054257877dc69004beea00c930412",
+  "appMainPath": "/app/bundles/v11-web-embark-a90bd6a6072b/main.dart.js",
+  "appMainSha256": "a90bd6a6072b763632997832204fe33d24082eccf93eadf9e4277e544f85b83d",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-dna-labs",
+  "publication": "web-embark",
   "registrationEnabled": false,
-  "release": "v11-web-dna-labs-ff84ccb04f37",
+  "release": "v11-web-embark-a90bd6a6072b",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
