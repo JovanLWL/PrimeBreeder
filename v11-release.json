@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-chat-authors-233cb15b986d/main.dart.js",
-  "appMainSha256": "233cb15b986ddd50d73a100a419e7f85192d53b02b2fa544b850b1167c987890",
+  "appMainPath": "/app/bundles/v11-web-account-age-9adbe5160e2e/main.dart.js",
+  "appMainSha256": "9adbe5160e2ee4b23e512703305dc16a5660798f7105803025ec129287319864",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-chat-authors",
+  "publication": "web-account-age",
   "registrationEnabled": false,
-  "release": "v11-web-chat-authors-233cb15b986d",
+  "release": "v11-web-account-age-9adbe5160e2e",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
