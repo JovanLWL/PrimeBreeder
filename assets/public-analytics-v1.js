@@ -69,12 +69,15 @@
       if (value === 'yes') start();
       if (value === 'no') clearAnalytics();
       settings.open = false;
-      summary.focus();
+      summary.focus({preventScroll:true});
     });
     panel.append(button);
   }
   settings.append(summary, panel);
-  document.body.append(settings);
+  const footer = document.querySelector('.footer-bottom') || document.querySelector('footer') || document.body;
+  const privacy = footer.querySelector('a[href$="privacy.html#choices"]');
+  if (privacy) privacy.after(settings);
+  else footer.append(settings);
   if (choice === 'yes') start();
   document.addEventListener('click', event => {
     if (choice !== 'yes' || !(event.target instanceof Element)) return;
