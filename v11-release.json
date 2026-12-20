@@ -1,12 +1,12 @@
 {
-  "appMainPath": "/app/bundles/v11-web-account-age-9adbe5160e2e/main.dart.js",
-  "appMainSha256": "9adbe5160e2ee4b23e512703305dc16a5660798f7105803025ec129287319864",
+  "appMainPath": "/app/bundles/v11-web-dashboard-switch-3451126eeb78/main.dart.js",
+  "appMainSha256": "3451126eeb78c2d9b36766eac28b0c514d3f7fd924d52ac507ea1775ac7580ea",
   "backendChanged": false,
   "baseHref": "/app/",
   "commercialActivation": false,
-  "publication": "web-account-age",
+  "publication": "web-dashboard-switch",
   "registrationEnabled": false,
-  "release": "v11-web-account-age-9adbe5160e2e",
+  "release": "v11-web-dashboard-switch-3451126eeb78",
   "socialAccountCreationEnabled": false,
   "version": "V11 owner-testing"
 }
